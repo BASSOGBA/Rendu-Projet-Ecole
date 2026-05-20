@@ -5,4 +5,5 @@ huggingface_hub
 Pillow
 numpy
 grad-cam
+opencv-python-headless
 streamlit
